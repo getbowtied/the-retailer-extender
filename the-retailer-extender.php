@@ -4,11 +4,11 @@
  * Plugin Name:       		The Retailer Extender
  * Plugin URI:        		https://theretailer-demo.getbowtied.com
  * Description:       		Extends the functionality of The Retailer with theme specific features.
- * Version:           		11.5
+ * Version:           		11.6
  * Author:            		Get Bowtied
  * Author URI:        		https://getbowtied.com
  * Requires at least: 		6.0
- * Tested up to: 			7.1
+ * Tested up to: 			7.2
  *
  * @package  The Retailer Extender
  * @author   Get Bowtied
